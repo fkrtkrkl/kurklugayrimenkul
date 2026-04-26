@@ -78,7 +78,7 @@ export default defineNuxtConfig({
   // Nitro
   nitro: {
     compressPublicAssets: true,
-    preset: 'node-server',
+    preset: 'vercel',
   },
 
   // Experimental
