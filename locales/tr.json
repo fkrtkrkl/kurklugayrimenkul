@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "siteName": "Kürklü Gayrimenkul",
+    "tagline": "Güvenilir Gayrimenkul Danışmanlığı"
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "listings": "İlanlar",
+    "services": "Hizmetler",
+    "about": "Hakkımızda",
+    "faq": "SSS",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "headline": "Hayalinizdeki Evi Bulun",
+    "subheadline": "Kürklü Gayrimenkul ile güvenli yatırım",
+    "cta": "İlanları Gör",
+    "ctaSecondary": "Ücretsiz Danışmanlık Al"
+  },
+  "listing": {
+    "satilik": "Satılık",
+    "kiralik": "Kiralık",
+    "pricePerMonth": "/ ay",
+    "sqm": "m²",
+    "rooms": "Oda",
+    "floor": "Kat",
+    "detail": "Detay"
+  },
+  "contact": {
+    "phone": "Telefon",
+    "email": "E-posta",
+    "address": "Adres",
+    "whatsapp": "WhatsApp",
+    "sendMessage": "Mesaj Gönder",
+    "freeConsultation": "Ücretsiz Danışmanlık"
+  },
+  "services": {
+    "buyProperty": "Satılık Gayrimenkul",
+    "rentProperty": "Kiralık Gayrimenkul",
+    "investmentConsulting": "Yatırım Danışmanlığı",
+    "appraisal": "Ekspertiz Hizmeti",
+    "landSales": "Arsa Satışı"
+  },
+  "footer": {
+    "rights": "Tüm hakları saklıdır.",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Şartları",
+    "cookies": "Çerez Politikası"
+  }
+}
